@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/maroon_kaolin_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/maroon_kaolin"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/maroon_kaolin_slab_top"
+    }
+  }
+}

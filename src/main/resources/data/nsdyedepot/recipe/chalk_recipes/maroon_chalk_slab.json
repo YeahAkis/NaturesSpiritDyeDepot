@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "chalk",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "nsdyedepot:maroon_chalk"
+    }
+  },
+  "result": {
+    "id": "nsdyedepot:maroon_chalk_slab",
+    "count": 6
+  }
+}

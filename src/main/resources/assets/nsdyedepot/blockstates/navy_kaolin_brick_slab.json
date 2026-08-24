@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/navy_kaolin_brick_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/navy_kaolin_bricks"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/navy_kaolin_brick_slab_top"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "nsdyedepot:ginger_kaolin"
+  },
+  "result": {
+    "id": "nsdyedepot:ginger_kaolin_stairs",
+    "count": 1
+  }
+}

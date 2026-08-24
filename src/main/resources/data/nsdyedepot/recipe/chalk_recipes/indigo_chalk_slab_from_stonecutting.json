@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "nsdyedepot:indigo_chalk"
+  },
+  "result": {
+    "id": "nsdyedepot:indigo_chalk_slab",
+    "count": 2
+  }
+}

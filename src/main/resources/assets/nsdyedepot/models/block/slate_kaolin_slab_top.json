@@ -1,0 +1,8 @@
+{
+  "parent": "natures_spirit:block/kaolin_slab_top",
+  "textures": {
+    "top": "nsdyedepot:block/slate_kaolin",
+    "side": "nsdyedepot:block/slate_kaolin",
+    "bottom": "nsdyedepot:block/slate_kaolin"
+  }
+}

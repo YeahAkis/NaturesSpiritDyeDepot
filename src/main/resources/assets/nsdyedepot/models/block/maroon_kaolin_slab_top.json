@@ -1,0 +1,8 @@
+{
+  "parent": "natures_spirit:block/kaolin_slab_top",
+  "textures": {
+    "top": "nsdyedepot:block/maroon_kaolin",
+    "side": "nsdyedepot:block/maroon_kaolin",
+    "bottom": "nsdyedepot:block/maroon_kaolin"
+  }
+}

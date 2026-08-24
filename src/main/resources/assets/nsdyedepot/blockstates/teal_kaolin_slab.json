@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/teal_kaolin_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/teal_kaolin"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/teal_kaolin_slab_top"
+    }
+  }
+}

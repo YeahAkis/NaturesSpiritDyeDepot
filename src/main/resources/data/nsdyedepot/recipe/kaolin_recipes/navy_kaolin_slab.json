@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "kaolin",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "nsdyedepot:navy_kaolin"
+    }
+  },
+  "result": {
+    "id": "nsdyedepot:navy_kaolin_slab",
+    "count": 6
+  }
+}

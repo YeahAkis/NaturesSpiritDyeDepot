@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "chalk",
+  "ingredients": [
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "natures_spirit:white_chalk"
+    },
+    {
+      "item": "dye_depot:tan_dye"
+    }
+  ],
+  "result": {
+    "id": "nsdyedepot:tan_chalk",
+    "count": 8
+  }
+}

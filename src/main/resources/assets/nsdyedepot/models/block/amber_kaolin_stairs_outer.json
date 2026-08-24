@@ -1,0 +1,8 @@
+{
+  "parent": "natures_spirit:block/kaolin_stairs_outer",
+  "textures": {
+    "top": "nsdyedepot:block/amber_kaolin",
+    "side": "nsdyedepot:block/amber_kaolin",
+    "bottom": "nsdyedepot:block/amber_kaolin"
+  }
+}

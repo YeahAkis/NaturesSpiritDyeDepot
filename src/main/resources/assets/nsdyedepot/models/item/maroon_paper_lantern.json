@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nsdyedepot:item/maroon_paper_lantern"
+  }
+}

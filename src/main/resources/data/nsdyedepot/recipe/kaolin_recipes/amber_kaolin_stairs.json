@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "kaolin",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "nsdyedepot:amber_kaolin"
+    }
+  },
+  "result": {
+    "id": "nsdyedepot:amber_kaolin_stairs",
+    "count": 4
+  }
+}

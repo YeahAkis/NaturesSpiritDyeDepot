@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "nsdyedepot:block/rose_paper_lantern"
+    },
+    "hanging=true": {
+      "model": "nsdyedepot:block/rose_paper_lantern_hanging"
+    }
+  }
+}

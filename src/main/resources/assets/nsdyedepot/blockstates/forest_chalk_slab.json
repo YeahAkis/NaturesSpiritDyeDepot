@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/forest_chalk_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/forest_chalk"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/forest_chalk_slab_top"
+    }
+  }
+}

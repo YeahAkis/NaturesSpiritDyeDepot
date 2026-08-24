@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "nsdyedepot:block/tan_paper_lantern"
+    },
+    "hanging=true": {
+      "model": "nsdyedepot:block/tan_paper_lantern_hanging"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "nsdyedepot:teal_kaolin_bricks"
+  },
+  "result": {
+    "id": "nsdyedepot:teal_kaolin_brick_stairs",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/rose_chalk_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/rose_chalk"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/rose_chalk_slab_top"
+    }
+  }
+}

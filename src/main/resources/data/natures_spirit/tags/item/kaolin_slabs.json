@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "nsdyedepot:maroon_kaolin_slab",
+    "nsdyedepot:rose_kaolin_slab",
+    "nsdyedepot:coral_kaolin_slab",
+    "nsdyedepot:indigo_kaolin_slab",
+    "nsdyedepot:navy_kaolin_slab",
+    "nsdyedepot:slate_kaolin_slab",
+    "nsdyedepot:olive_kaolin_slab",
+    "nsdyedepot:amber_kaolin_slab",
+    "nsdyedepot:beige_kaolin_slab",
+    "nsdyedepot:teal_kaolin_slab",
+    "nsdyedepot:mint_kaolin_slab",
+    "nsdyedepot:aqua_kaolin_slab",
+    "nsdyedepot:verdant_kaolin_slab",
+    "nsdyedepot:forest_kaolin_slab",
+    "nsdyedepot:ginger_kaolin_slab",
+    "nsdyedepot:tan_kaolin_slab"
+  ]
+}

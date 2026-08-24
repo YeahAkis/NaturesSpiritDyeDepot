@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "nsdyedepot:navy_chalk"
+  },
+  "result": {
+    "id": "nsdyedepot:navy_chalk_stairs",
+    "count": 1
+  }
+}

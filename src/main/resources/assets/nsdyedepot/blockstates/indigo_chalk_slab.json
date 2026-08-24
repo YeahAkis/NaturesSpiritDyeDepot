@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/indigo_chalk_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/indigo_chalk"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/indigo_chalk_slab_top"
+    }
+  }
+}

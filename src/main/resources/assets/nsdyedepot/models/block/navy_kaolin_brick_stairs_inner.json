@@ -1,0 +1,8 @@
+{
+  "parent": "natures_spirit:block/kaolin_brick_stairs_inner",
+  "textures": {
+    "top": "nsdyedepot:block/navy_kaolin_bricks",
+    "side": "nsdyedepot:block/navy_kaolin_bricks",
+    "bottom": "nsdyedepot:block/navy_kaolin_bricks"
+  }
+}

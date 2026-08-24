@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "nsdyedepot:olive_kaolin"
+  },
+  "result": {
+    "id": "nsdyedepot:olive_kaolin_bricks",
+    "count": 1
+  }
+}

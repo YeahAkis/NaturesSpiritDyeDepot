@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "nsdyedepot:forest_chalk"
+  },
+  "result": {
+    "id": "nsdyedepot:forest_chalk_slab",
+    "count": 2
+  }
+}

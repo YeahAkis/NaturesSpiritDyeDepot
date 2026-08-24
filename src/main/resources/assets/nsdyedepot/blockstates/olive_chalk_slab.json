@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/olive_chalk_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/olive_chalk"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/olive_chalk_slab_top"
+    }
+  }
+}

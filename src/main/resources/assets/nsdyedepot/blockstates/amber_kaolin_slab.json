@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/amber_kaolin_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/amber_kaolin"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/amber_kaolin_slab_top"
+    }
+  }
+}

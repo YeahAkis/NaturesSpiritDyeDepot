@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "chalk",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "nsdyedepot:coral_chalk"
+    }
+  },
+  "result": {
+    "id": "nsdyedepot:coral_chalk_stairs",
+    "count": 4
+  }
+}

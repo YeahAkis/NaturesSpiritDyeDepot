@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/navy_chalk_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/navy_chalk"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/navy_chalk_slab_top"
+    }
+  }
+}

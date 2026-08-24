@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/tan_chalk_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/tan_chalk"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/tan_chalk_slab_top"
+    }
+  }
+}

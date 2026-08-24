@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "nsdyedepot:tan_kaolin"
+  },
+  "result": {
+    "id": "nsdyedepot:tan_kaolin_bricks",
+    "count": 1
+  }
+}

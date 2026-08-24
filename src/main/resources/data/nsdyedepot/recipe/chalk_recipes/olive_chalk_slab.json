@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "chalk",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "nsdyedepot:olive_chalk"
+    }
+  },
+  "result": {
+    "id": "nsdyedepot:olive_chalk_slab",
+    "count": 6
+  }
+}

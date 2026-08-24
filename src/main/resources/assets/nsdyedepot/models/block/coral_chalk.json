@@ -1,0 +1,6 @@
+{
+  "parent": "natures_spirit:block/white_chalk",
+  "textures": {
+    "all": "nsdyedepot:block/coral_chalk"
+  }
+}

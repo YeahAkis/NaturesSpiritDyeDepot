@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "nsdyedepot:coral_kaolin"
+  },
+  "result": {
+    "id": "nsdyedepot:coral_kaolin_slab",
+    "count": 2
+  }
+}

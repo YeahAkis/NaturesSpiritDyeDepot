@@ -1,0 +1,6 @@
+{
+  "parent": "natures_spirit:block/kaolin",
+  "textures": {
+    "all": "nsdyedepot:block/rose_kaolin"
+  }
+}

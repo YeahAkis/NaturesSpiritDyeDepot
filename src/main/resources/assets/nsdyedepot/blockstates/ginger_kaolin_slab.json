@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/ginger_kaolin_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/ginger_kaolin"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/ginger_kaolin_slab_top"
+    }
+  }
+}

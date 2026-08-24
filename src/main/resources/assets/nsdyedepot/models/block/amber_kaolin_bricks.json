@@ -1,0 +1,6 @@
+{
+  "parent": "natures_spirit:block/kaolin_bricks",
+  "textures": {
+    "all": "nsdyedepot:block/amber_kaolin_bricks"
+  }
+}

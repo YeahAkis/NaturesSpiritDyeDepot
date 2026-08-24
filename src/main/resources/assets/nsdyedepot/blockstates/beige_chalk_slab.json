@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "nsdyedepot:block/beige_chalk_slab"
+    },
+    "type=double": {
+      "model": "nsdyedepot:block/beige_chalk"
+    },
+    "type=top": {
+      "model": "nsdyedepot:block/beige_chalk_slab_top"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "natures_spirit:block/white_chalk_stairs_inner",
+  "textures": {
+    "top": "nsdyedepot:block/beige_chalk",
+    "side": "nsdyedepot:block/beige_chalk",
+    "bottom": "nsdyedepot:block/beige_chalk"
+  }
+}

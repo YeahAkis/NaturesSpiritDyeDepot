@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "nsdyedepot:aqua_kaolin"
+  },
+  "result": {
+    "id": "nsdyedepot:aqua_kaolin_brick_stairs",
+    "count": 1
+  }
+}

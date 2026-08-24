@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "chalk",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "nsdyedepot:mint_chalk"
+    }
+  },
+  "result": {
+    "id": "nsdyedepot:mint_chalk_slab",
+    "count": 6
+  }
+}

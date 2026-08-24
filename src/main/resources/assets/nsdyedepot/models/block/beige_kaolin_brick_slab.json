@@ -1,0 +1,8 @@
+{
+  "parent": "natures_spirit:block/kaolin_brick_slab",
+  "textures": {
+    "top": "nsdyedepot:block/beige_kaolin_bricks",
+    "side": "nsdyedepot:block/beige_kaolin_bricks",
+    "bottom": "nsdyedepot:block/beige_kaolin_bricks"
+  }
+}

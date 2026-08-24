@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "nsdyedepot:block/maroon_paper_lantern"
+    },
+    "hanging=true": {
+      "model": "nsdyedepot:block/maroon_paper_lantern_hanging"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nsdyedepot:item/amber_paper_lantern"
+  }
+}
